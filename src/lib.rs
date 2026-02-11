@@ -19,6 +19,7 @@ pub fn evaluate(text: &str) -> Finding {
 #[cfg(test)]
 mod tests {
     use super::*;
+
     #[test]
     fn risky_scores_higher() {
         let safe = evaluate("internal note");
